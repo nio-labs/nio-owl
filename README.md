@@ -17,11 +17,13 @@
 | **`Owl`** | `nioxs owl` | `Qwen2.5-0.5B-Instruct` (`IQ3_XXS` CUDA `imatrix`) + 4 Folios | `318.2 MB` + Folios | `~580–680 MB` | Multi-chapter stories/novels, grounded QA, financial CSV analysis |
 | **`Owl XS`** | `nioxs owl-xs` | `SmolLM2-135M-Instruct` (`Q4_K_M`) + 4 Folios | `101 MB` + Folios | `~180–300 MB` | Ultra-light kids stories, passage QA, financial summaries |
 
-### Modular Voice Folios (`v0.8.0`)
-- **`folio-kids`:** Warm, playful children's storytelling (`TinyStories`, `4,000` rows).
-- **`folio-encyclopedia`:** Passage-grounded QA + Fact Guard (`SQuAD v2`, `4,000` rows).
-- **`folio-finance`:** Financial & CSV commentary paired with Owl's **Deterministic Rust Math/CSV Guard** (`financial-qa-10K`, `4,000` rows).
-- **`folio-novel`:** Vivid long-form & multi-chapter fiction paired with **Story Bible + persistent `llama-server` streaming** (`writingprompts`, `4,000` rows).
+### Modular Voice Folios (`v0.8.0` — `6` Folios × `0.5B` & `135M`)
+- **`folio-kids`:** Warm, playful children's storytelling (`TinyStories`, `4,000` rows — `0.5B`: `2.638` PPL).
+- **`folio-encyclopedia`:** Passage-grounded QA + Fact Guard (`SQuAD v2`, `4,000` rows) + `atlas-core` (`286,081` SimpleWiki articles) + auto Web Scout fallback.
+- **`folio-finance`:** Financial & CSV commentary paired with Owl's **Deterministic Rust Math/CSV Guard** (`financial-qa-10K`, `4,000` rows — `73.20%` numeric recall).
+- **`folio-analyst`:** Structured executive/research briefs & trade-offs (`alpaca-cleaned`, `4,000` rows — `0.5B`: **`2.855` PPL**, `135M`: **`3.780` PPL**).
+- **`folio-novel`:** Vivid long-form & multi-chapter fiction paired with **Story Bible + persistent `llama-server` streaming** (`writingprompts`, `4,000` rows — `0.5B`: `18.050` PPL, `13.8%` rep).
+- **`folio-romance`:** Emotionally grounded dialogue & relationship arcs (`writingprompts` disjoint split, `4,000` rows — `0.5B`: **`17.683` PPL**, `135M`: **`19.454` PPL**).
 
 ---
 
