@@ -13,7 +13,7 @@
 
 | Tier | Command | Base Model | Disk Size | Est. RAM | Best For |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| **`Owl Pro`** *(Planned)* | `nioxs owl --pro` | `Qwen2.5-1.5B-Instruct` (`IQ3_XXS` / `Q4_K_M`) + 4 Folios | `~750–940 MB` + Folios | `~1.2–1.6 GB` | Deep reading comprehension (`TriviaQA` escalation), rich multi-chapter novels, complex financial analysis |
+| **`Owl Pro`** *(Planned)* | `nioxs owl --pro` | `Qwen2.5-1.5B-Instruct` (`IQ3_XXS` CUDA `imatrix`) + 4 Folios | `~750–800 MB` + Folios | `~1.1–1.3 GB` | Deep reading comprehension (`TriviaQA` escalation), rich multi-chapter novels, complex financial analysis |
 | **`Owl`** | `nioxs owl` | `Qwen2.5-0.5B-Instruct` (`IQ3_XXS` CUDA `imatrix`) + 4 Folios | `318.2 MB` + Folios | `~580–680 MB` | Multi-chapter stories/novels, grounded QA, financial CSV analysis |
 | **`Owl XS`** | `nioxs owl-xs` | `SmolLM2-135M-Instruct` (`Q4_K_M`) + 4 Folios | `101 MB` + Folios | `~180–300 MB` | Ultra-light kids stories, passage QA, financial summaries |
 
